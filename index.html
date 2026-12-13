@@ -18,12 +18,15 @@ video{display:block;width:100%;height:auto;background:#000;border-radius:8px}
 .warn{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--dn);border-radius:8px;padding:10px 14px;margin:14px 0;font-size:15px}
 .warn ul{margin:4px 0;padding-left:1.2em}
 .note{color:var(--muted);font-size:14px;margin:10px 2px}
+h2{font-size:17px;border-left:6px solid var(--brand);padding-left:10px;margin:28px 0 8px}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+nav.toc a{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 10px;color:var(--fg);text-decoration:none;font-size:14px}
 </style>
 </head>
 <body>
 <header>
 <h1>警備技能競技会 競技動作イメージ</h1>
-<div class="sub">アニメーション（吹き出し付き・約6分半）</div>
+<div class="sub">動きのイメージ（アニメーション4本）</div>
 </header>
 <main>
 <div class="warn">
@@ -32,10 +35,29 @@ video{display:block;width:100%;height:auto;background:#000;border-radius:8px}
 <li>関係者以外への転送・URLの共有はご遠慮ください。</li>
 </ul>
 </div>
+<p class="note">再生ボタンを押すと始まります。音声はありません。スマートフォンでは横向きにすると大きく見られます。位置・時間は目安です。</p>
+<nav class="toc"><a href="#zentai">1. 競技全体</a><a href="#chudan">2. 警戒棒 中段</a><a href="#gedan">3. 警戒棒 下段</a><a href="#hansou">4. 負傷者の搬送</a></nav>
+
+<h2 id="zentai">1. 競技全体の動き（吹き出し付き・約6分半）</h2>
 <video controls playsinline preload="metadata" poster="poster.jpg">
 <source src="anime.mp4" type="video/mp4">
 </video>
-<p class="note">再生ボタンを押すと始まります。音声はありません。スマートフォンでは横向きにすると大きく見られます。位置・時間は目安です。</p>
+
+<h2 id="chudan">2. 警戒棒 中段の構えから中段打ち（約46秒）</h2>
+<video controls playsinline preload="metadata" poster="keikaibou_chudan.jpg">
+<source src="keikaibou_chudan.mp4" type="video/mp4">
+</video>
+
+<h2 id="gedan">3. 警戒棒 下段の構えから下段打ち（約36秒）</h2>
+<video controls playsinline preload="metadata" poster="keikaibou_gedan.jpg">
+<source src="keikaibou_gedan.mp4" type="video/mp4">
+</video>
+
+<h2 id="hansou">4. 負傷者の搬送（肩を貸して搬送・約1分）</h2>
+<video controls playsinline preload="metadata" poster="hansou.jpg">
+<source src="hansou.mp4" type="video/mp4">
+</video>
+<p class="note">※この動画は11月30日時点の動きです。立ち位置は「警備員が負傷者の右」、折り返しは「警備員が内側」に変わっています。最新の動きは「1. 競技全体の動き」と競技要領で確認してください。</p>
 </main>
 </body>
 </html>
