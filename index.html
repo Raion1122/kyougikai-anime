@@ -25,12 +25,20 @@ details.mem{background:var(--card);border:1px solid var(--line);border-radius:8p
 details.mem summary{cursor:pointer;padding:12px 14px;font-size:17px;font-weight:bold}
 details.mem ol{margin:0;padding:0 14px 14px 3em}
 details.mem .chg{color:var(--muted);font-size:14px}
+h3{font-size:15px;margin:18px 2px 6px}
+.credit{margin:6px 2px;font-size:15px;font-weight:bold}
+ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.gorei button{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:8px 12px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;font:inherit;text-align:left;cursor:pointer}
+.gorei .no{min-width:1.8em;color:var(--muted);font-size:14px}
+.gorei .nm{flex:1}
+.gorei button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.gorei button.on .no{color:#c9d8ec}
 </style>
 </head>
 <body>
 <header>
 <h1>警備技能競技会 競技動作イメージ</h1>
-<div class="sub">動きのイメージ（アニメーション4本）</div>
+<div class="sub">動きのイメージ（アニメーション4本）と警備長の号令（音声）</div>
 </header>
 <main>
 <div class="warn">
@@ -39,8 +47,8 @@ details.mem .chg{color:var(--muted);font-size:14px}
 <li>関係者以外への転送・URLの共有はご遠慮ください。</li>
 </ul>
 </div>
-<p class="note">再生ボタンを押すと始まります。音声はありません。スマートフォンでは横向きにすると大きく見られます。位置・時間は目安です。</p>
-<nav class="toc"><a href="#zentai">1. 競技全体</a><a href="#chudan">2. 警戒棒 中段</a><a href="#gedan">3. 警戒棒 下段</a><a href="#hansou">4. 負傷者の搬送</a></nav>
+<p class="note">再生ボタンを押すと始まります。動画に音声はありません。スマートフォンでは横向きにすると大きく見られます。位置・時間は目安です。</p>
+<nav class="toc"><a href="#zentai">1. 競技全体</a><a href="#chudan">2. 警戒棒 中段</a><a href="#gedan">3. 警戒棒 下段</a><a href="#hansou">4. 負傷者の搬送</a><a href="#gorei">5. 警備長の号令</a></nav>
 
 <h2 id="zentai">1. 競技全体の動き（吹き出し付き・約6分半）</h2>
 <video controls playsinline preload="metadata" poster="poster.jpg?v=1214">
@@ -63,6 +71,62 @@ details.mem .chg{color:var(--muted);font-size:14px}
 <source src="hansou.mp4?v=1213" type="video/mp4">
 </video>
 <p class="note">12/13版：行きも帰りも警備員は負傷者の右側（左肩を貸す）。折り返しは右回りで、警備員が内側です。</p>
+
+<h2 id="gorei">5. 警備長の号令（AI音声・27本）</h2>
+<p class="note">基本動作競技の順番どおりです。押すとその1本だけが流れ、もう一度押すと止まります。号令の前後の間（ま）は目安です。</p>
+<p class="credit">音声：VOICEVOX:玄野武宏</p>
+<h3>基本動作（12本）</h3>
+<ol class="gorei" start="1">
+<li><button type="button" data-src="gorei/01.mp3?v=1217"><span class="no">1</span><span class="nm">気をつけ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/02.mp3?v=1217"><span class="no">2</span><span class="nm">敬礼</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/03.mp3?v=1217"><span class="no">3</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/04.mp3?v=1217"><span class="no">4</span><span class="nm">3歩前へ進め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/05.mp3?v=1217"><span class="no">5</span><span class="nm">回れ右</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/06.mp3?v=1217"><span class="no">6</span><span class="nm">3歩前へ進め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/07.mp3?v=1217"><span class="no">7</span><span class="nm">左向け左</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/08.mp3?v=1217"><span class="no">8</span><span class="nm">半ば右向け右</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/09.mp3?v=1217"><span class="no">9</span><span class="nm">回れ右</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/10.mp3?v=1217"><span class="no">10</span><span class="nm">右向け右</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/11.mp3?v=1217"><span class="no">11</span><span class="nm">半ば左向け左</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/12.mp3?v=1217"><span class="no">12</span><span class="nm">休め</span><span class="st" aria-hidden="true">▶</span></button></li>
+</ol>
+<h3>警戒棒操作（14本）</h3>
+<ol class="gorei" start="13">
+<li><button type="button" data-src="gorei/13.mp3?v=1217"><span class="no">13</span><span class="nm">続いて警戒棒操作を行う、気をつけ！ 警戒棒を取れ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/14.mp3?v=1217"><span class="no">14</span><span class="nm">敬礼</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/15.mp3?v=1217"><span class="no">15</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/16.mp3?v=1217"><span class="no">16</span><span class="nm">下段に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/17.mp3?v=1217"><span class="no">17</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/18.mp3?v=1217"><span class="no">18</span><span class="nm">中段に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/19.mp3?v=1217"><span class="no">19</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/20.mp3?v=1217"><span class="no">20</span><span class="nm">両手に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/21.mp3?v=1217"><span class="no">21</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/22.mp3?v=1217"><span class="no">22</span><span class="nm">下段打ち用意、始め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/23.mp3?v=1217"><span class="no">23</span><span class="nm">やめ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/24.mp3?v=1217"><span class="no">24</span><span class="nm">中段打ち用意、始め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/25.mp3?v=1217"><span class="no">25</span><span class="nm">やめ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/26.mp3?v=1217"><span class="no">26</span><span class="nm">おさめ</span><span class="st" aria-hidden="true">▶</span></button></li>
+</ol>
+<h3>終わりの言葉（1本）</h3>
+<ol class="gorei" start="27">
+<li><button type="button" data-src="gorei/27.mp3?v=1217"><span class="no">27</span><span class="nm">以上で、基本動作競技終了します</span><span class="st" aria-hidden="true">▶</span></button></li>
+</ol>
+<script>
+(function(){
+var a=new Audio(),now=null;
+function off(){if(now){now.classList.remove('on');now.setAttribute('aria-pressed','false');now.querySelector('.st').textContent='▶';now=null}}
+a.addEventListener('ended',off);
+document.querySelectorAll('.gorei button').forEach(function(b){
+b.setAttribute('aria-pressed','false');
+b.addEventListener('click',function(){
+if(now===b){a.pause();off();return}
+off();document.querySelectorAll('video').forEach(function(v){v.pause()});
+now=b;b.classList.add('on');b.setAttribute('aria-pressed','true');b.querySelector('.st').textContent='■';
+a.src=b.dataset.src;a.play().catch(function(){if(now===b)off()});
+});});
+document.querySelectorAll('video').forEach(function(v){v.addEventListener('play',function(){a.pause();off()})});
+})();
+</script>
 
 <details class="mem" id="member">
 <summary>企画・運営PTメンバー（15名・敬称略）</summary>
