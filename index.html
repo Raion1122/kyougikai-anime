@@ -31,6 +31,9 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 .gorei button{display:flex;align-items:center;gap:10px;width:100%;min-height:48px;padding:8px 12px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;font:inherit;text-align:left;cursor:pointer}
 .gorei .no{min-width:1.8em;color:var(--muted);font-size:14px}
 .gorei .nm{flex:1}
+.koe{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:420px;margin:10px 0}
+.koe button{min-height:48px;padding:8px 12px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;font:inherit;cursor:pointer}
+.koe button[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:bold}
 .gorei button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .gorei button.on .no{color:#c9d8ec}
 </style>
@@ -73,8 +76,9 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 <p class="note">12/13版：行きも帰りも警備員は負傷者の右側（左肩を貸す）。折り返しは右回りで、警備員が内側です。</p>
 
 <h2 id="gorei">5. 警備長の号令（AI音声・27本）</h2>
-<p class="note">基本動作競技の順番どおりです。押すとその1本だけが流れ、もう一度押すと止まります。号令の前後の間（ま）は目安です。</p>
-<p class="credit">音声：Microsoft Keita（Windowsの音声）</p>
+<p class="note">基本動作競技の順番どおりです。押すとその1本だけが流れ、もう一度押すと止まります。下のボタンで声を切り替えて聞き比べられます。号令の前後の間（ま）は目安です。</p>
+<div class="koe" role="group" aria-label="声を選ぶ"><button type="button" data-v="keita" aria-pressed="true">Keita（男性）</button><button type="button" data-v="nanami" aria-pressed="false">Nanami（女性）</button></div>
+<p class="credit" id="credit">音声：Microsoft Keita（Windowsの音声）</p>
 <h3>基本動作（12本）</h3>
 <ol class="gorei" start="1">
 <li><button type="button" data-src="gorei/keita/01.mp3?v=1217k"><span class="no">1</span><span class="nm">気をつけ</span><span class="st" aria-hidden="true">▶</span></button></li>
@@ -113,16 +117,19 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 </ol>
 <script>
 (function(){
-var a=new Audio(),now=null;
+var a=new Audio(),now=null,koe='keita';
 function off(){if(now){now.classList.remove('on');now.setAttribute('aria-pressed','false');now.querySelector('.st').textContent='▶';now=null}}
 a.addEventListener('ended',off);
+document.querySelectorAll('.koe button').forEach(function(k){k.addEventListener('click',function(){a.pause();off();koe=k.dataset.v;
+document.querySelectorAll('.koe button').forEach(function(x){x.setAttribute('aria-pressed',String(x===k))});
+document.getElementById('credit').textContent=koe==='keita'?'音声：Microsoft Keita（Windowsの音声）':'音声：Microsoft Nanami（Microsoftの読み上げ音声）'})});
 document.querySelectorAll('.gorei button').forEach(function(b){
 b.setAttribute('aria-pressed','false');
 b.addEventListener('click',function(){
 if(now===b){a.pause();off();return}
 off();document.querySelectorAll('video').forEach(function(v){v.pause()});
 now=b;b.classList.add('on');b.setAttribute('aria-pressed','true');b.querySelector('.st').textContent='■';
-a.src=b.dataset.src;a.play().catch(function(){if(now===b)off()});
+a.src=b.dataset.src.replace('/keita/','/'+koe+'/');a.play().catch(function(){if(now===b)off()});
 });});
 document.querySelectorAll('video').forEach(function(v){v.addEventListener('play',function(){a.pause();off()})});
 })();
