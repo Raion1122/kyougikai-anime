@@ -35,6 +35,9 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 .gorei button:disabled{opacity:.6;cursor:default}
 .gorei button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .gorei button.on .no{color:#c9d8ec}
+.overview-title{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;margin:28px 0 8px}
+.overview-title h2{margin:0}
+.overview-title .note{flex:1 1 280px;margin:0}
 </style>
 </head>
 <body>
@@ -52,7 +55,7 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 <p class="note">再生ボタンを押すと始まります。競技動作の動画は無音です。号令は音声で、式典は音声付きの動画で確認できます。スマートフォンでは横向きにすると大きく見られます。位置・時間は目安です。</p>
 <nav class="toc"><a href="#zentai">1. 競技全体</a><a href="#chudan">2. 警戒棒 中段</a><a href="#gedan">3. 警戒棒 下段</a><a href="#hansou">4. 負傷者の搬送</a><a href="#gorei">5. 警備長の号令</a><a href="#ceremony">6. 式典の予習（隊員向け）</a></nav>
 
-<h2 id="zentai">1. 競技全体の動き（吹き出し付き・約6分半）</h2>
+<div class="overview-title"><h2 id="zentai">1. 競技全体の動き（吹き出し付き・約6分半）</h2><p class="note">スマホの場合、画面横にしてみていただいた方が見やすいかもしれません。</p></div>
 <video controls playsinline preload="metadata" poster="poster.jpg?v=1219">
 <source src="anime.mp4?v=1219" type="video/mp4">
 </video>
