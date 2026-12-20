@@ -49,8 +49,8 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 <li>関係者以外への転送・URLの共有はご遠慮ください。</li>
 </ul>
 </div>
-<p class="note">再生ボタンを押すと始まります。動画に音声はありません。スマートフォンでは横向きにすると大きく見られます。位置・時間は目安です。</p>
-<nav class="toc"><a href="#zentai">1. 競技全体</a><a href="#chudan">2. 警戒棒 中段</a><a href="#gedan">3. 警戒棒 下段</a><a href="#tooshi">号令音声（肉声・実演用 通し）</a><a href="#hansou">4. 負傷者の搬送</a><a href="#gorei">5. 警備長の号令</a><a href="#ceremony">6. 式典の予習（隊員向け）</a></nav>
+<p class="note">再生ボタンを押すと始まります。競技動作の動画は無音です。号令は音声で、式典は音声付きの動画で確認できます。スマートフォンでは横向きにすると大きく見られます。位置・時間は目安です。</p>
+<nav class="toc"><a href="#zentai">1. 競技全体</a><a href="#chudan">2. 警戒棒 中段</a><a href="#gedan">3. 警戒棒 下段</a><a href="#hansou">4. 負傷者の搬送</a><a href="#gorei">5. 警備長の号令</a><a href="#ceremony">6. 式典の予習（隊員向け）</a></nav>
 
 <h2 id="zentai">1. 競技全体の動き（吹き出し付き・約6分半）</h2>
 <video controls playsinline preload="metadata" poster="poster.jpg?v=1219">
@@ -67,19 +67,18 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 <video controls playsinline preload="metadata" poster="keikaibou_gedan.jpg">
 <source src="keikaibou_gedan.mp4" type="video/mp4">
 </video>
-<h2 id="tooshi">号令音声（肉声・実演用 通し・約2分16秒）</h2>
-<audio controls preload="metadata" src="gorei/nikusei_tooshi_01-25.mp3?v=1218"></audio>
-<p class="note">警備長の号令（肉声）1〜25番を、実演の流れのまま1本につないだ音声です。号令のあとに動作の時間をあけています（短い号令は約2秒、動作のある号令は3〜5秒、「警戒棒を取れ」のあとは約13秒）。</p>
-
 <h2 id="hansou">4. 負傷者の搬送（肩を貸して搬送・約1分25秒）</h2>
 <video controls playsinline preload="metadata" poster="hansou.jpg?v=1213">
 <source src="hansou.mp4?v=1213" type="video/mp4">
 </video>
 <p class="note">12/13版：行きも帰りも警備員は負傷者の右側（左肩を貸す）。折り返しは右回りで、警備員が内側です。</p>
 
-<h2 id="gorei">5. 警備長の号令（肉声25本）</h2>
-<p class="note">基本動作競技の順番に並べています。番号を押すとその号令が流れ、もう一度押すと止まります。</p>
-<p class="credit">実際の号令の録音（肉声）</p>
+<h2 id="gorei">5. 警備長の号令（肉声）</h2>
+<h3 id="tooshi">通し再生（1〜25番・約2分16秒）</h3>
+<audio controls preload="metadata" src="gorei/nikusei_tooshi_01-25.mp3?v=1218"></audio>
+<p class="note">号令のあとに動作の時間を設けています。音声に合わせて一連の動きを練習できます。</p>
+<p class="credit">掛け声のサンプル（全25本）</p>
+<p class="note">聞きたい号令を押すと、その掛け声だけが流れます。もう一度押すと止まります。</p>
 <h3>基本動作（12本）</h3>
 <ol class="gorei" start="1">
 <li><button type="button" data-src="gorei/nikusei/01.mp3"><span class="no">1</span><span class="nm">気をつけ</span><span class="st" aria-hidden="true">▶</span></button></li>
@@ -134,7 +133,8 @@ document.querySelectorAll('a[data-start]').forEach(link=>link.addEventListener('
 </script>
 <script>
 (function(){
-var a=new Audio(),now=null;
+var a=new Audio(),now=null,full=document.querySelector('#tooshi + audio');
+full.addEventListener('play',function(){a.pause();off()});
 function off(){if(now){now.classList.remove('on');now.setAttribute('aria-pressed','false');now.querySelector('.st').textContent='▶';now=null}}
 a.addEventListener('ended',off);
 document.querySelectorAll('.gorei button[data-src]').forEach(function(b){
@@ -143,7 +143,7 @@ b.addEventListener('click',function(){
 if(now===b){a.pause();off();return}
 off();document.querySelectorAll('video').forEach(function(v){v.pause()});
 now=b;b.classList.add('on');b.setAttribute('aria-pressed','true');b.querySelector('.st').textContent='■';
-a.src=b.dataset.src;a.play().catch(function(){if(now===b)off()});
+full.pause();a.src=b.dataset.src;a.play().catch(function(){if(now===b)off()});
 });});
 document.querySelectorAll('video').forEach(function(v){v.addEventListener('play',function(){a.pause();off()})});
 })();
