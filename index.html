@@ -33,10 +33,6 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 .gorei .no{min-width:1.8em;color:var(--muted);font-size:14px}
 .gorei .nm{flex:1}
 .gorei button:disabled{opacity:.6;cursor:default}
-.koe{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:560px;margin:10px 0}
-.koe .nb{display:inline-block}
-.koe button{min-height:48px;padding:8px 12px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;font:inherit;cursor:pointer}
-.koe button[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:bold}
 .gorei button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .gorei button.on .no{color:#c9d8ec}
 </style>
@@ -81,45 +77,44 @@ ol.gorei{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-c
 </video>
 <p class="note">12/13版：行きも帰りも警備員は負傷者の右側（左肩を貸す）。折り返しは右回りで、警備員が内側です。</p>
 
-<h2 id="gorei">5. 警備長の号令（27本）</h2>
-<p class="note">基本動作競技の順番どおりです。押すとその1本だけが流れ、もう一度押すと止まります。下のボタンで声を切り替えて聞き比べられます。号令の前後の間（ま）は目安です。「肉声」は実際の号令の録音で、26番と27番は準備中です。</p>
-<div class="koe" role="group" aria-label="声を選ぶ"><button type="button" data-v="keita" aria-pressed="true">Keita<wbr><span class="nb">（男性）</span></button><button type="button" data-v="nanami" aria-pressed="false">Nanami<wbr><span class="nb">（女性）</span></button><button type="button" data-v="nikusei" aria-pressed="false">肉声<wbr><span class="nb">（録音）</span></button></div>
-<p class="credit" id="credit">音声：Microsoft Keita（Windowsの音声）</p>
+<h2 id="gorei">5. 警備長の号令（肉声25本・2本準備中）</h2>
+<p class="note">基本動作競技の順番に並べています。番号を押すとその号令が流れ、もう一度押すと止まります。26番と27番は録音準備中です。</p>
+<p class="credit">実際の号令の録音（肉声）</p>
 <h3>基本動作（12本）</h3>
 <ol class="gorei" start="1">
-<li><button type="button" data-src="gorei/keita/01.mp3?v=1217k"><span class="no">1</span><span class="nm">気をつけ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/02.mp3?v=1217k"><span class="no">2</span><span class="nm">敬礼</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/03.mp3?v=1217k"><span class="no">3</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/04.mp3?v=1217k"><span class="no">4</span><span class="nm">3歩前へ進め</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/05.mp3?v=1217k"><span class="no">5</span><span class="nm">回れ右</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/06.mp3?v=1217k"><span class="no">6</span><span class="nm">3歩前へ進め</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/07.mp3?v=1217k"><span class="no">7</span><span class="nm">左向け左</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/08.mp3?v=1217k"><span class="no">8</span><span class="nm">半ば右向け右</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/09.mp3?v=1217k"><span class="no">9</span><span class="nm">回れ右</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/10.mp3?v=1217k"><span class="no">10</span><span class="nm">右向け右</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/11.mp3?v=1217k"><span class="no">11</span><span class="nm">半ば左向け左</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/12.mp3?v=1217k"><span class="no">12</span><span class="nm">休め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/01.mp3"><span class="no">1</span><span class="nm">気をつけ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/02.mp3"><span class="no">2</span><span class="nm">敬礼</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/03.mp3"><span class="no">3</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/04.mp3"><span class="no">4</span><span class="nm">3歩前へ進め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/05.mp3"><span class="no">5</span><span class="nm">回れ右</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/06.mp3"><span class="no">6</span><span class="nm">3歩前へ進め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/07.mp3"><span class="no">7</span><span class="nm">左向け左</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/08.mp3"><span class="no">8</span><span class="nm">半ば右向け右</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/09.mp3"><span class="no">9</span><span class="nm">回れ右</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/10.mp3"><span class="no">10</span><span class="nm">右向け右</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/11.mp3"><span class="no">11</span><span class="nm">半ば左向け左</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/12.mp3"><span class="no">12</span><span class="nm">休め</span><span class="st" aria-hidden="true">▶</span></button></li>
 </ol>
 <h3>警戒棒操作（14本）</h3>
 <ol class="gorei" start="13">
-<li><button type="button" data-src="gorei/keita/13.mp3?v=1217k"><span class="no">13</span><span class="nm">続いて警戒棒操作を行う、気をつけ！ 警戒棒を取れ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/14.mp3?v=1217k"><span class="no">14</span><span class="nm">敬礼</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/15.mp3?v=1217k"><span class="no">15</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/16.mp3?v=1217k"><span class="no">16</span><span class="nm">下段に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/17.mp3?v=1217k"><span class="no">17</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/18.mp3?v=1217k"><span class="no">18</span><span class="nm">中段に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/19.mp3?v=1217k"><span class="no">19</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/20.mp3?v=1217k"><span class="no">20</span><span class="nm">両手に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/21.mp3?v=1217k"><span class="no">21</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/22.mp3?v=1217k"><span class="no">22</span><span class="nm">下段打ち用意、始め</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/23.mp3?v=1217k"><span class="no">23</span><span class="nm">やめ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/24.mp3?v=1217k"><span class="no">24</span><span class="nm">中段打ち用意、始め</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/25.mp3?v=1217k"><span class="no">25</span><span class="nm">やめ</span><span class="st" aria-hidden="true">▶</span></button></li>
-<li><button type="button" data-src="gorei/keita/26.mp3?v=1217k"><span class="no">26</span><span class="nm">おさめ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/13.mp3"><span class="no">13</span><span class="nm">続いて警戒棒操作を行う、気をつけ！ 警戒棒を取れ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/14.mp3"><span class="no">14</span><span class="nm">敬礼</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/15.mp3"><span class="no">15</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/16.mp3"><span class="no">16</span><span class="nm">下段に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/17.mp3"><span class="no">17</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/18.mp3"><span class="no">18</span><span class="nm">中段に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/19.mp3"><span class="no">19</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/20.mp3"><span class="no">20</span><span class="nm">両手に構え</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/21.mp3"><span class="no">21</span><span class="nm">なおれ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/22.mp3"><span class="no">22</span><span class="nm">下段打ち用意、始め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/23.mp3"><span class="no">23</span><span class="nm">やめ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/24.mp3"><span class="no">24</span><span class="nm">中段打ち用意、始め</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" data-src="gorei/nikusei/25.mp3"><span class="no">25</span><span class="nm">やめ</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" disabled><span class="no">26</span><span class="nm">おさめ</span><span class="st" >準備中</span></button></li>
 </ol>
 <h3>終わりの言葉（1本）</h3>
 <ol class="gorei" start="27">
-<li><button type="button" data-src="gorei/keita/27.mp3?v=1217k"><span class="no">27</span><span class="nm">以上で、基本動作競技終了します</span><span class="st" aria-hidden="true">▶</span></button></li>
+<li><button type="button" disabled><span class="no">27</span><span class="nm">以上で、基本動作競技終了します</span><span class="st" >準備中</span></button></li>
 </ol>
 <h2 id="ceremony">6. 第12回 開会式・表彰式・閉会式（隊員向け・20分03秒）</h2>
 <p>第12回の映像で、号令を聞いてから選手が動き出すまでの間を確認しましょう。画面上部に場面名が表示されます。</p>
@@ -144,20 +139,16 @@ document.querySelectorAll('a[data-start]').forEach(link=>link.addEventListener('
 </script>
 <script>
 (function(){
-var a=new Audio(),now=null,koe='keita';
+var a=new Audio(),now=null;
 function off(){if(now){now.classList.remove('on');now.setAttribute('aria-pressed','false');now.querySelector('.st').textContent='▶';now=null}}
 a.addEventListener('ended',off);
-document.querySelectorAll('.koe button').forEach(function(k){k.addEventListener('click',function(){a.pause();off();koe=k.dataset.v;
-document.querySelectorAll('.koe button').forEach(function(x){x.setAttribute('aria-pressed',String(x===k))});
-document.getElementById('credit').textContent={keita:'音声：Microsoft Keita（Windowsの音声）',nanami:'音声：Microsoft Nanami（Microsoftの読み上げ音声）',nikusei:'音声：実際の号令の録音（肉声）'}[koe];
-document.querySelectorAll('.gorei button').forEach(function(b){var no=koe==='nikusei'&&/\/2[67]\.mp3/.test(b.dataset.src);b.disabled=no;b.querySelector('.st').textContent=no?'準備中':'▶'})})});
-document.querySelectorAll('.gorei button').forEach(function(b){
+document.querySelectorAll('.gorei button[data-src]').forEach(function(b){
 b.setAttribute('aria-pressed','false');
 b.addEventListener('click',function(){
 if(now===b){a.pause();off();return}
 off();document.querySelectorAll('video').forEach(function(v){v.pause()});
 now=b;b.classList.add('on');b.setAttribute('aria-pressed','true');b.querySelector('.st').textContent='■';
-a.src=b.dataset.src.replace('/keita/','/'+koe+'/');a.play().catch(function(){if(now===b)off()});
+a.src=b.dataset.src;a.play().catch(function(){if(now===b)off()});
 });});
 document.querySelectorAll('video').forEach(function(v){v.addEventListener('play',function(){a.pause();off()})});
 })();
